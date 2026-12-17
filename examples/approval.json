@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "reviewer": "Fictional change lead",
+  "sha256": {
+    "plan.json": "4284d8fd0cf352b6f090e886ac2ec2c8539ce442186c32d1d5276968a77360d5",
+    "planner-report.json": "935b078bdda406f6b8705f2da083cf1d918cda17cd09fa992aad4b73b6f13577",
+    "check-rules.json": "a1f3045f1bf6ffe060b76625119c0cfc34a7293a3c0782470b7aae33af32c801"
+  }
+}
